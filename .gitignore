@@ -1,0 +1,6 @@
+data/
+.env*
+!.env.supabase.example
+.vercel/
+dist/
+demo-dist/
