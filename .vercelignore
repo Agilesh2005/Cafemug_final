@@ -1,9 +1,0 @@
-.env*
-data/
-.git/
-.vercel/
-*.sqlite*
-*.sql
-test.mjs
-README.md
-dist/
